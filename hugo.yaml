@@ -1,4 +1,28 @@
-baseURL: https://example.org/
-locale: en-us
-title: My New Hugo Project
-theme: minimal
+baseURL: https://aitools-ja.pages.dev/
+locale: ja
+title: "AIツールレビュー"
+theme: PaperMod
+
+params:
+  description: "クリエイターとビジネスのための最高のAIツールの正直なレビュー"
+  author: AI Tools Reviews
+  ShowReadingTime: true
+  ShowShareButtons: false
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowToc: true
+  TocOpen: false
+  defaultTheme: auto
+
+menu:
+  main:
+    - name: Reviews
+      url: /posts/
+      weight: 1
+
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
